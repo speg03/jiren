@@ -441,11 +441,11 @@ wheels = [
 
 [[package]]
 name = "nestargs"
-version = "2.1.0"
+version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d6/3f/5a4d6a42e2bc5be94af6b6cacc988c5966ce5169d7c906d135cdc6624f0f/nestargs-2.1.0.tar.gz", hash = "sha256:cbc89d0943ba84ce1d7d4c22461b4cd06c61427cfe9505f3e2fa346af7ede2f0", size = 3739, upload-time = "2026-08-23T08:45:27.07Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d2/b2/27e84bce5e30e66bd57482c657e3aab380d365cc2972c87ee95184a9218c/nestargs-3.0.0.tar.gz", hash = "sha256:11d8971cab0cafb4ba645f8f9218a549ea5bbfba8e8662f5582d57ca9bcd45a9", size = 4074, upload-time = "2026-11-03T03:12:24.727Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/bf/8de59ccaa42dde6d9cb6e9698af2e4b63a94f5b8f0972de3fd50f41d0afc/nestargs-2.1.0-py3-none-any.whl", hash = "sha256:a41683bca10c2bdcc56da354d5b79b18b7128ed5ba86cd3fcb8ed8b15a993a4a", size = 4227, upload-time = "2026-08-23T08:45:26.271Z" },
+    { url = "https://files.pythonhosted.org/packages/a8/68/d28b88f60375206b1440ea73f1f8dfbd0f053beb1e2e80ab2e577cf75bc5/nestargs-3.0.0-py3-none-any.whl", hash = "sha256:d595db0ed6032b7ad7f600e7eb83625d10a80f1c731f609e4391c525822f3bcb", size = 4229, upload-time = "2026-11-03T03:12:23.901Z" },
 ]
 
 [[package]]
